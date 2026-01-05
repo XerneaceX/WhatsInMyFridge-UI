@@ -1,0 +1,51 @@
+div {
+    display: flex;
+}
+html {
+    display: flex;
+    height: 100%;
+}
+
+header {
+    display: flex;
+    background-color: lightgray;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: lightgray;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: orange;
+    margin: 10px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.ingredient-box {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+#ingredient-container {
+    flex-wrap: wrap;
+}
+
+#main-container {
+    height: 100%;
+    flex-direction: column;
+}
